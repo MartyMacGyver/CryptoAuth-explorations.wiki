@@ -16,7 +16,7 @@ _Many of the tools used here are Windows-only. I'm currently testing and develop
 ### ━ [Modding the USB Dongle's Hardware](Modding-the-USB-Dongle's-Hardware)
 ### ━ [Developing the USB Dongle's Firmware](Developing-the-USB-Dongle's-Firmware)
 ### ━ [Flashing the USB Dongle's Firmware](Flashing-the-USB-Dongle's-Firmware)
-### ━ [Communication via Python 3](Communicating-with-the-USB-Dongle-via-Python-3) (_Coming soon_)
+### ━ [Communication via Python 3](Communicating-with-the-USB-Dongle-via-Python-3)
 ### ━ [Communication via the ACES utility](Communicating-with-the-USB-Dongle-via-Atmel-ACES) (_Coming soon_)
 
 * * *

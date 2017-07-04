@@ -1,5 +1,11 @@
 ## Build the Firmware
 
+The latest code [in the main repo on `master`](https://github.com/MartyMacGyver/CryptoAuth-explorations) is modded.
+
+The code [in the main repo[tagged `baseline`](https://github.com/MartyMacGyver/CryptoAuth-explorations/tree/baseline) is the unmodified code (just cleaned up so as to build more readily in Atmel Studio 7).
+
+* * *
+
 Open `CombinedLibraries.atsln`
 
 *   We need to build the HID version. There are some configs to choose from:
@@ -7,7 +13,7 @@ Open `CombinedLibraries.atsln`
     *   `OutputConfigAT88ubaseECC108` is the default one initially
     *   `OutputConfigDefault` appears to be exactly the same
 
-If you're doing this from the original unmodified code:
+If you're doing this from the original unmodified code (not what's in the repo):
 
 *   Edit `DevelopmentKits\AT88CK590\CombinedLibraries\KitModules\Combined_Discover.h`
     *   Choose a #define (this guide covers the CK590)
